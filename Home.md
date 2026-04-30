@@ -6,7 +6,7 @@ Esta documentação foi organizada para concentrar os artefatos funcionais do pr
 
 ## Estrutura da documentação
 
-- [Backlog e User Stories](Backlog-e-User-Stories)
+- [Épicos e User Stories](Epicos-e-User-Stories)
 - [Casos de Teste](Casos-de-Teste)
 
 ## Objetivo da API
