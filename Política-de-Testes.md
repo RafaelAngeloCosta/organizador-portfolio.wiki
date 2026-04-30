@@ -7,7 +7,7 @@
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 ID | Autor | Mudanças | Data e Hora | Aprovadores
 -- | -- | -- | -- | --
-01 | Rafael A | Inclusão da documentação | 28/10/2025 | CTO
+01 | Rafael A | Inclusão da documentação | 25/04/2026 | CTO
 
 </div></div>
 <hr data-start="712" data-end="715">
