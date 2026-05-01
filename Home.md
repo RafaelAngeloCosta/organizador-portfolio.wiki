@@ -8,6 +8,7 @@ Esta documentação foi organizada para concentrar os artefatos funcionais do pr
 
 - [Épicos e User Stories](Épicos-e-User-Stories)
 - [Casos de Teste](Casos-de-Teste)
+- [Política de Testes](Política-de-Testes)
 
 ## Objetivo da API
 
