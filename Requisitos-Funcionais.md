@@ -1,4 +1,4 @@
-# Requisitos Funcionais (RFs)
+# Requisitos Funcionais
 
 ## RF01 - Autenticação para Acesso aos Portfólios
 **Descrição:** O usuário deve estar autenticado para acessar os endpoints de portfólios.  
