@@ -1,4 +1,4 @@
-# Requisitos Não Funcionais 
+# Requisitos não Funcionais 
 
 ## RNF01 - SEGURANÇA
 
