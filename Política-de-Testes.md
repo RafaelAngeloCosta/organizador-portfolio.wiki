@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h1 data-start="357" data-end="386">🧪 <strong data-start="362" data-end="384">Política de Testes</strong></h1>
+<!--StartFragment--><h1 data-start="357" data-end="386"> <strong data-start="362" data-end="384">Política de Testes</strong></h1>
 <p data-start="387" data-end="431">📘 <em data-start="390" data-end="429">Baseado na norma ISO/IEC/IEEE 29119-3</em></p>
 <hr data-start="433" data-end="436">
 <h2 data-start="438" data-end="469">🕓 <strong data-start="444" data-end="469">Histórico de Mudanças</strong></h2>
