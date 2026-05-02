@@ -97,22 +97,3 @@ Como usuário autenticado, quero remover um portfólio cadastrado, para excluir 
 3. Em caso de sucesso, a API deve retornar mensagem de remoção com `data: null`.
 4. Caso o portfólio não exista, a API deve retornar `404`.
 5. Caso o portfólio pertença a outro usuário, a API deve retornar `403`.
-
-## Regras transversais
-
-1. As respostas devem seguir um padrão único de sucesso e erro.
-2. As mensagens de erro devem respeitar os códigos já definidos: `400`, `401`, `403`, `404` e `409`.
-3. Quando necessário, a API deve retornar detalhes em `error.details`.
-4. Os campos `id` e `userId` devem ser numéricos e sequenciais, iniciando em `1`.
-5. O corpo das requisições deve aceitar apenas JSON válido.
-6. Os dados são mantidos em memória, portanto não há persistência após o reinício da aplicação.
-
-## Sugestão de organização no backlog
-
-1. Story 1: Cadastro de usuário
-2. Story 2: Login de usuário
-3. Story 3: Cadastro de portfólio
-4. Story 4: Listagem de portfólios
-5. Story 5: Consulta de portfólio por ID
-6. Story 6: Atualização de portfólio
-7. Story 7: Exclusão de portfólio
